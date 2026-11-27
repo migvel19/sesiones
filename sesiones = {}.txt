@@ -1,0 +1,57 @@
+MATRIZ= {}
+#de filas y columnas
+fila = int (input("5"))
+columna = int (input("3"))
+sesiones_fila = for i in range (fila)
+seciones_columna = for g in range (columna)
+sesiones = for i and g in range
+sesiones = [A,B,C,D,E]
+print = (g: "ID CLIENTE")
+CLIENTE_A: [110,210,12]
+CLIENTE_B:[120,50,2]
+ CLIENTE_C[130,140,10]
+CLIENTE_D[140,180,9]
+CLIENTE_E{150,120,2}
+print("MATRIZ DE sesiones")
+for sesion in sesiones
+# funcion para clasificar compromiso
+
+def
+clasificar_compromiso(duracion, clics):
+if duracion > 180 and clics > 8:
+return "Alto"
+elif duracion < 60 or clics < 3:
+return "Bajo"
+else:
+return "Medio"
+def
+clasificar_compromiso: int (input:(g = CLIENTE_A))
+if duracion > 180 and clics > 8:
+return "Alto
+def
+clasificar_compromiso: int (input:(g = CLIENTE_B))
+elif 
+duracion < 60 or clics < 3:
+return "baJo"
+def
+if duracion: int(input (CLIENTE_C))
+return "Alto"
+if duracion: int(input(CLIENTE_D))
+return "Alto"
+int (input(CLIENTE_E))
+else:
+return "Medio"
+print("INFORME FINAL DE COMPROMISO)
+for sesion in sesiones:
+id_cliente = ("g": duracion and clics)
+clasificacion=
+clasificar_compromiso(duracion , clics)
+"clasificacion"
+
+
+
+
+
+
+
+
